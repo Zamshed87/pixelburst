@@ -1,6 +1,6 @@
 # PixelBurst - Burst-Scalable Image Optimization on Amazon EKS
 
-![PixelBurst AWS architecture](docs/images/pixelburst-aws-architecture.png)
+![PixelBurst AWS architecture](docs/images/pixelburst-aws-architecture-v2.png)
 
 PixelBurst is a queue-based image optimization platform created to demonstrate a realistic DevSecOps workflow on Amazon Web Services. The system accepts image uploads through a stateless API, stores source files in Amazon S3, buffers work in Redis, and uses independently scalable worker pods to resize, sharpen, compress, and convert images.
 
