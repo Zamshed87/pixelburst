@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pixelburst-config
+  namespace: pixelburst
+data:
+  AWS_REGION: "__AWS_REGION__"
+  S3_BUCKET: "__S3_BUCKET__"
+  REDIS_URL: "redis://redis:6379"
+  MAX_UPLOAD_BYTES: "12582912"
+  DEMO_JOB_COUNT: "20"

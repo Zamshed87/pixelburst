@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: pixelburst
+  labels:
+    app.kubernetes.io/part-of: pixelburst
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: pixelburst
+  namespace: pixelburst
+  labels:
+    app.kubernetes.io/part-of: pixelburst

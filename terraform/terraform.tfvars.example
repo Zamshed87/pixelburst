@@ -1,0 +1,5 @@
+aws_region         = "ap-southeast-1"
+project_name       = "pixelburst"
+cluster_name       = "pixelburst-eks"
+kubernetes_version = "1.36"
+node_instance_type = "t3.medium"

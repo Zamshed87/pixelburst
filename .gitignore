@@ -1,0 +1,10 @@
+node_modules/
+rendered/
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/.terraform.lock.hcl
+terraform/terraform.tfvars
+.env
+*.log
+.DS_Store

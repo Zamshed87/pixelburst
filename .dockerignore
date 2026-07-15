@@ -1,0 +1,14 @@
+.git
+.github
+terraform
+k8s
+scripts
+docs
+rendered
+node_modules
+npm-debug.log
+*.log
+*.zip
+*.tfstate
+*.tfstate.*
+package-lock.json.internal-backup-*
