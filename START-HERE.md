@@ -23,7 +23,8 @@ unzip pixelburst-eks-project.zip
 cd pixelburst-eks
 
 export DOCKERHUB_USERNAME="YOUR_USER"
-export DOCKERHUB_TOKEN="YOUR_ACCESS_TOKEN"
+read -r -s -p "Docker Hub access token: " DOCKERHUB_TOKEN; echo
+export DOCKERHUB_TOKEN
 
 aws sts get-caller-identity
 
